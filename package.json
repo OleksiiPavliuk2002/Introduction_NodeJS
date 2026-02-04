@@ -1,0 +1,22 @@
+{
+  "name": "node_task1",
+  "version": "1.0.0",
+  "description": "Configure a Node.js project that can be launched using the `npm start` script. The application should read a command-line argument called `--name`. If this argument is not present in the command line, `NAME` should be taken from a `.env` file. If such a file is not present, then the `name` should be set to `\"unknown user\"`. The application should output a message to the console saying `\"Hello ${name}!\"`.",
+  "main": "app.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "start": "node app.js",
+    "test": "jest --runInBand"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
